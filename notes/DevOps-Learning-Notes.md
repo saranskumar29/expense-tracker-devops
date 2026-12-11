@@ -314,3 +314,26 @@ Docker Desktop may not be running.
 
 
 
+# Continuous Integration (CI)
+
+CI automatically validates code changes.
+
+Workflow:
+
+Code Push
+    ↓
+GitHub Actions
+    ↓
+Build
+    ↓
+Test
+    ↓
+Result
+
+Benefits:
+
+- Early error detection
+- Consistent builds
+- Automated validation
+
+
