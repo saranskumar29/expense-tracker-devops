@@ -1,12 +1,18 @@
 package expense_tracker.model;
 
+import jakarta.persistence.*;
+
+@Entity
 public class Expense {
 
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
+
     private String description;
     private Double amount;
 
-     public Expense() {
+    public Expense() {
     }
 
     public Expense(Long id, String description, Double amount) {
@@ -23,7 +29,7 @@ public class Expense {
         this.id = id;
     }
 
-     public String getDescription() {
+    public String getDescription() {
         return description;
     }
 

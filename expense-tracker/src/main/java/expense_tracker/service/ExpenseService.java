@@ -1,23 +1,25 @@
 package expense_tracker.service;
 
 import expense_tracker.model.Expense;
+import expense_tracker.repository.ExpenseRepository;
 import org.springframework.stereotype.Service;
 
-import java.util.ArrayList;
 import java.util.List;
 
 @Service
 public class ExpenseService {
 
-    private final List<Expense> expenses = new ArrayList<>();
+    private final ExpenseRepository repository;
+
+    public ExpenseService(ExpenseRepository repository) {
+        this.repository = repository;
+    }
 
     public List<Expense> getAllExpenses() {
-        return expenses;
+        return repository.findAll();
     }
 
     public Expense addExpense(Expense expense) {
-        expense.setId((long) (expenses.size() + 1));
-        expenses.add(expense);
-        return expense;
+        return repository.save(expense);
     }
 }

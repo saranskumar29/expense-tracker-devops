@@ -370,3 +370,39 @@ Trigger:
 
 Push to main branch
 
+
+# PostgreSQL Integration
+
+Architecture:
+
+Controller
+     ↓
+Service
+     ↓
+Repository
+     ↓
+PostgreSQL
+
+Technologies:
+
+- Spring Data JPA
+- Hibernate
+- PostgreSQL
+
+Concepts Learned:
+
+- Entity
+- Repository
+- Dependency Injection
+- Persistence
+- Automatic Table Creation
+
+Annotations:
+
+@Entity
+@Id
+@GeneratedValue
+
+Database Verification:
+
+select * from expense;
