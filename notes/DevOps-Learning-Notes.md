@@ -337,3 +337,36 @@ Benefits:
 - Automated validation
 
 
+# First CI Pipeline
+
+Workflow:
+
+Developer Pushes Code
+          ↓
+GitHub
+          ↓
+GitHub Actions
+          ↓
+Ubuntu Runner
+          ↓
+Install Java
+          ↓
+Maven Build
+          ↓
+Success/Failure
+
+Benefits:
+
+- Automatic validation
+- Consistent builds
+- Early bug detection
+- Foundation for CD
+
+Build File:
+
+.github/workflows/build.yml
+
+Trigger:
+
+Push to main branch
+
