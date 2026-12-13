@@ -47,9 +47,7 @@ echo.
 echo =========================================
 echo Git Status After Commit
 echo =========================================
-git status
 
-git status >> %LOGFILE% 2>&1
 
 git push
 
